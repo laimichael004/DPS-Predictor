@@ -17,7 +17,7 @@ The source database is the SQLite file `encounter.db` created by **LOA Logs**. M
 
 1. Close LOA Logs or make a copy of `encounter.db` so the export is taken from a stable snapshot.
 2. Open the database copy in **DB Browser for SQLite**.
-3. Open the **Execute SQL** tab, paste the query below, and run it. Change only the player names, encounter ID cutoff, or excluded specializations if your own export needs different values.
+3. Open the **Execute SQL** tab, paste the query below, and run it. Change only the encounter ID cutoff, class name,  player names or excluded specializations if your own export needs different values.
 
 ```sql
 SELECT 
