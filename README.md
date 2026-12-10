@@ -46,7 +46,7 @@ WHERE enc.id >= 12768
   AND s.class = 'Scrapper'
   AND (s.spec IS NULL OR s.spec != 'Shock Training')
   AND sup.class IN ('Bard', 'Paladin', 'Artist', 'Valkyrie')
-  AND (sup.spec IS NULL OR sup.spec NOT IN ('Liberator', 'Judgment', 'True Courage', 'Recurrence'))
+  AND (sup.spec IS NULL OR sup.spec NOT IN ('Shining Knight', 'Judgment', 'True Courage', 'Recurrence'))
   AND s.name IN ('Chickomo', 'Chickommo', 'Chickzap', 'Chickbop', 'Chickpop')
   AND EXISTS (
       SELECT 1
